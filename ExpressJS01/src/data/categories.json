@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Điện thoại",
+    "description": "Smartphone và điện thoại di động"
+  },
+  {
+    "name": "Laptop",
+    "description": "Máy tính xách tay và laptop"
+  },
+  {
+    "name": "Tai nghe",
+    "description": "Tai nghe không dây và có dây"
+  },
+  {
+    "name": "Đồng hồ",
+    "description": "Đồng hồ thông minh và đồng hồ thời trang"
+  },
+  {
+    "name": "Máy ảnh",
+    "description": "Máy ảnh DSLR và mirrorless"
+  },
+  {
+    "name": "Tablet",
+    "description": "Máy tính bảng"
+  }
+]
+

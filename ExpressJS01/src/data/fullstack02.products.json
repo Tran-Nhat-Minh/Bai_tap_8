@@ -1,0 +1,238 @@
+[{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845ce"
+  },
+  "name": "iPhone 15 Pro Max",
+  "description": "iPhone 15 Pro Max 256GB, màn hình 6.7 inch, chip A17 Pro, camera 48MP",
+  "price": 29990000,
+  "quantity": 50,
+  "categoryName": "Điện thoại",
+  "categoryId": "69376efb77878580b3a6c08d",
+  "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400",
+  "promotion": 5,
+  "views": 1250
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845cf"
+  },
+  "name": "Samsung Galaxy S24 Ultra",
+  "description": "Samsung Galaxy S24 Ultra 512GB, màn hình Dynamic AMOLED 2X, S Pen",
+  "price": 27990000,
+  "quantity": 30,
+  "categoryName": "Điện thoại",
+  "categoryId": "69376efb77878580b3a6c08d",
+  "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400",
+  "promotion": 10,
+  "views": 980
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d0"
+  },
+  "name": "Xiaomi 14 Pro",
+  "description": "Xiaomi 14 Pro 256GB, Snapdragon 8 Gen 3, camera Leica",
+  "price": 19990000,
+  "quantity": 75,
+  "categoryName": "Điện thoại",
+  "categoryId": "69376efb77878580b3a6c08d",
+  "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=400",
+  "promotion": 0,
+  "views": 650
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d1"
+  },
+  "name": "OPPO Find X7",
+  "description": "OPPO Find X7 256GB, camera Hasselblad, sạc nhanh 100W",
+  "price": 18990000,
+  "quantity": 40,
+  "categoryName": "Điện thoại",
+  "categoryId": "69376efb77878580b3a6c08d",
+  "image": "https://images.unsplash.com/photo-1601972602237-8c79241e468b?w=400",
+  "promotion": 8,
+  "views": 420
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d2"
+  },
+  "name": "MacBook Pro M3",
+  "description": "MacBook Pro 14 inch M3, 16GB RAM, 512GB SSD",
+  "price": 49990000,
+  "quantity": 25,
+  "categoryName": "Laptop",
+  "categoryId": "69376efb77878580b3a6c08e",
+  "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400",
+  "promotion": 0,
+  "views": 2100
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d3"
+  },
+  "name": "Dell XPS 15",
+  "description": "Dell XPS 15 OLED, Intel Core i7, 16GB RAM, 1TB SSD",
+  "price": 42990000,
+  "quantity": 20,
+  "categoryName": "Laptop",
+  "categoryId": "69376efb77878580b3a6c08e",
+  "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400",
+  "promotion": 12,
+  "views": 1500
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d4"
+  },
+  "name": "ASUS ROG Strix G16",
+  "description": "ASUS ROG Strix G16, RTX 4060, Intel i7, 16GB RAM",
+  "price": 32990000,
+  "quantity": 15,
+  "categoryName": "Laptop",
+  "categoryId": "69376efb77878580b3a6c08e",
+  "image": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=400",
+  "promotion": 15,
+  "views": 1800
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d5"
+  },
+  "name": "Lenovo ThinkPad X1 Carbon",
+  "description": "Lenovo ThinkPad X1 Carbon Gen 11, Intel i7, 16GB RAM, 512GB SSD",
+  "price": 38990000,
+  "quantity": 18,
+  "categoryName": "Laptop",
+  "categoryId": "69376efb77878580b3a6c08e",
+  "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400",
+  "promotion": 0,
+  "views": 950
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d6"
+  },
+  "name": "AirPods Pro 2",
+  "description": "Apple AirPods Pro 2, chống ồn chủ động, MagSafe",
+  "price": 6990000,
+  "quantity": 100,
+  "categoryName": "Tai nghe",
+  "categoryId": "69376efb77878580b3a6c08f",
+  "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=400",
+  "promotion": 5,
+  "views": 3200
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d7"
+  },
+  "name": "Sony WH-1000XM5",
+  "description": "Sony WH-1000XM5, chống ồn tốt nhất, pin 30 giờ",
+  "price": 8990000,
+  "quantity": 60,
+  "categoryName": "Tai nghe",
+  "categoryId": "69376efb77878580b3a6c08f",
+  "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+  "promotion": 10,
+  "views": 2800
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d8"
+  },
+  "name": "Samsung Galaxy Buds2 Pro",
+  "description": "Samsung Galaxy Buds2 Pro, chống ồn, âm thanh 360",
+  "price": 4990000,
+  "quantity": 80,
+  "categoryName": "Tai nghe",
+  "categoryId": "69376efb77878580b3a6c08f",
+  "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=400",
+  "promotion": 0,
+  "views": 1100
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845d9"
+  },
+  "name": "Apple Watch Series 9",
+  "description": "Apple Watch Series 9 45mm, GPS, màn hình Always-On",
+  "price": 10990000,
+  "quantity": 45,
+  "categoryName": "Đồng hồ",
+  "categoryId": "69376efb77878580b3a6c090",
+  "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+  "promotion": 8,
+  "views": 1900
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845da"
+  },
+  "name": "Samsung Galaxy Watch6",
+  "description": "Samsung Galaxy Watch6 44mm, LTE, đo huyết áp",
+  "price": 8990000,
+  "quantity": 35,
+  "categoryName": "Đồng hồ",
+  "categoryId": "69376efb77878580b3a6c090",
+  "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+  "promotion": 12,
+  "views": 1400
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845db"
+  },
+  "name": "Canon EOS R6 Mark II",
+  "description": "Canon EOS R6 Mark II, full-frame, 24.2MP, quay video 4K",
+  "price": 59990000,
+  "quantity": 12,
+  "categoryName": "Máy ảnh",
+  "categoryId": "69376efb77878580b3a6c091",
+  "image": "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400",
+  "promotion": 0,
+  "views": 850
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845dc"
+  },
+  "name": "Sony A7 IV",
+  "description": "Sony Alpha 7 IV, full-frame, 33MP, ống kính 28-70mm",
+  "price": 64990000,
+  "quantity": 10,
+  "categoryName": "Máy ảnh",
+  "categoryId": "69376efb77878580b3a6c091",
+  "image": "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?w=400",
+  "promotion": 5,
+  "views": 720
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845dd"
+  },
+  "name": "iPad Pro 12.9 inch",
+  "description": "iPad Pro 12.9 inch M2, 256GB, màn hình Liquid Retina XDR",
+  "price": 27990000,
+  "quantity": 30,
+  "categoryName": "Tablet",
+  "categoryId": "69376efb77878580b3a6c092",
+  "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400",
+  "promotion": 0,
+  "views": 1600
+},
+{
+  "_id": {
+    "$oid": "6938345e1b3f063d715845de"
+  },
+  "name": "Samsung Galaxy Tab S9 Ultra",
+  "description": "Samsung Galaxy Tab S9 Ultra 14.6 inch, 256GB, S Pen",
+  "price": 24990000,
+  "quantity": 25,
+  "categoryName": "Tablet",
+  "categoryId": "69376efb77878580b3a6c092",
+  "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400",
+  "promotion": 10,
+  "views": 1300
+}]

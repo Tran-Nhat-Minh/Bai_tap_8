@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "69376efb77878580b3a6c08d"
+  },
+  "name": "Điện thoại",
+  "description": "Smartphone và điện thoại di động"
+},
+{
+  "_id": {
+    "$oid": "69376efb77878580b3a6c08e"
+  },
+  "name": "Laptop",
+  "description": "Máy tính xách tay và laptop"
+},
+{
+  "_id": {
+    "$oid": "69376efb77878580b3a6c08f"
+  },
+  "name": "Tai nghe",
+  "description": "Tai nghe không dây và có dây"
+},
+{
+  "_id": {
+    "$oid": "69376efb77878580b3a6c090"
+  },
+  "name": "Đồng hồ",
+  "description": "Đồng hồ thông minh và đồng hồ thời trang"
+},
+{
+  "_id": {
+    "$oid": "69376efb77878580b3a6c091"
+  },
+  "name": "Máy ảnh",
+  "description": "Máy ảnh DSLR và mirrorless"
+},
+{
+  "_id": {
+    "$oid": "69376efb77878580b3a6c092"
+  },
+  "name": "Tablet",
+  "description": "Máy tính bảng"
+}]
